@@ -1,3 +1,2 @@
 bsu.downstreamlabs.com
-
-downstreamneo4j
+ssh as downstream user - requires pubkey auth (talk to tony)
