@@ -1,0 +1,1 @@
+[[img/simplified-graph-schema.png]]
