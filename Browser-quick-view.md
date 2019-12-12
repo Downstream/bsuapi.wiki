@@ -1,3 +1,4 @@
+```javascript
 $.ajax({
   url: "http://localhost:7474/bsuapi/",
   success: (data) => {
@@ -22,3 +23,4 @@ $.ajax({
     xhr.setRequestHeader ("Authorization", "Basic " + btoa("neo4j:d0wnstr34m"));
   }
 });
+```
