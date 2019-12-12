@@ -12,10 +12,15 @@ $.ajax({
        tContain.append($("<h3>"+ topic +"</h3>"));
        for (idx in data.topics[topic]) {
          entry = data.topics[topic][idx];
-         t = $("<div>");
+         entryID = "el"+topic+idx;
+         t = $("<div id='"+entryID+"'>");
          t.append($("<h5>"+ entry.name +"</h5>"));
          if (entry.smallImage) {
-           t.append($("<img src='"+ entry.smallImage +"'>"));
+           img = $("<img />").attr('src', entry.smallImage).on('load', function() {
+             if (this.complete && typeof this.naturalWidth != "undefined" && this.naturalWidth != 0) {
+               $("#"+entryID).append(img);
+             }
+           });
          }
          tContain.append(t);
        }
